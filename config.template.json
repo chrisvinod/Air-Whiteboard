@@ -1,0 +1,99 @@
+{
+  "_help": [
+    "This is an overview. Air Whiteboard doesn't read this file.",
+    "Copy single values from here into the overrides of your own settings file:",
+    "%APPDATA%\\AirWhiteboard\\settings.json",
+    "What each value means is explained in README.md, under All settings."
+  ],
+  "overrides": {
+    "camera": {
+      "index": 0,
+      "max_index": 3,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "first_frame_timeout_s": 5.0,
+      "lost_after_s": 2.0,
+      "retry_every_s": 2.0
+    },
+    "tracking": {
+      "detection_confidence": 0.6,
+      "presence_confidence": 0.6,
+      "tracking_confidence": 0.6,
+      "right_hand_label": "Right",
+      "min_handedness_score": 0.8,
+      "max_palm_tilt_deg": 65.0,
+      "max_roll_deg": 60.0,
+      "min_palm_size": 0.06,
+      "max_jump_per_s": 6.0,
+      "pictures_before_following": 5,
+      "same_hand_distance": 0.1,
+      "keep_tolerance": 1.12,
+      "stable_time_s": 0.15,
+      "max_frame_gap_s": 0.25
+    },
+    "mapping": {
+      "region_width": 0.7,
+      "region_max_height": 0.6,
+      "center_x": 0.5,
+      "center_y": 0.42,
+      "palm_center_y": 0.62
+    },
+    "smoothing": {
+      "min_cutoff": 0.5,
+      "beta": 0.008,
+      "speed_cutoff": 1.0
+    },
+    "gestures": {
+      "extended_reach": 0.6,
+      "folded_reach": 0.35,
+      "drawing_min_reach": 0.5,
+      "thumb_folded": 1.3,
+      "thumb_out": 1.5,
+      "thumb_open_palm": 1.3,
+      "fingers_joined": 0.17,
+      "fingers_loose": 0.19,
+      "fingers_separated": 0.22,
+      "loose_time_s": 0.2,
+      "drawing_hold_s": 0.12,
+      "ink_delay_s": 0.05,
+      "ink_delay_after_switch_s": 0.2,
+      "drawing_release_s": 0.05,
+      "drawing_turn_start": 45.0,
+      "drawing_turn_stop": 55.0,
+      "change_lowered": 0.07,
+      "change_raised": 0.2,
+      "change_thumb": 0.25,
+      "change_max_s": 0.4,
+      "colour_hold_s": 0.25,
+      "eraser_hold_s": 0.3,
+      "eraser_move_distance": 25.0,
+      "eraser_move_time_s": 0.3,
+      "erasing_min_reach": 0.5,
+      "other_gesture_s": 0.15,
+      "forget_hand_s": 1.0,
+      "palm_always_s": 1.0,
+      "palm_after_undo_s": 1.3,
+      "thumb_fist": 1.4,
+      "undo_hold_s": 0.5,
+      "undo_max_movement": 0.025,
+      "undo_cancel_distance": 0.12,
+      "fist_cooldown_s": 0.5,
+      "closing_time_s": 0.6,
+      "both_palms_hold_s": 0.7,
+      "both_palms_max_tilt": 60.0,
+      "gesture_release_s": 0.1,
+      "retreat_window_s": 0.5,
+      "retreat_suspected": 0.94,
+      "retreat_certain": 0.82
+    },
+    "canvas": {
+      "aspect": null,
+      "brush_width": 6.0,
+      "min_point_distance": 1.5,
+      "eraser_radius": 45.0,
+      "max_undo_operations": 500,
+      "ink_smoothing": 1.6
+    }
+  }
+}
